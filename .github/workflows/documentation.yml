@@ -3,15 +3,9 @@ name: Documentation
 on:
   push:
     branches: [main]
-    paths:
-      - 'docs/**'
-      - '.github/workflows/documentation.yml'
   pull_request:
     types: [opened, reopened, synchronize]
     branches: [main]
-    paths:
-      - 'docs/**'
-      - '.github/workflows/documentation.yml'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}

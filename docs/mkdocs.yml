@@ -2,10 +2,17 @@ site_name: Learning AI
 site_url: https://jnonino.github.io/learning-ai/
 docs_dir: content
 
+copyright: "&copy; 2026 Julian Nonino"
+
 # Repository settings
 repo_url: https://github.com/jnonino/learning-ai
 repo_name: jnonino/learning-ai
 edit_uri: edit/main/docs/content/
+
+extra:
+  analytics:
+    provider: google
+    property: G-2HGW1T1KSP
 
 theme:
   variant: modern
@@ -34,6 +41,10 @@ plugins:
       enable_creation_date: true
 
 nav:
-  - Home: index.md
-  # - Guide:
-  #     - Getting Started: guide/getting-started.md
+  - Learning AI: index.md
+  - Path:
+      - Guide: path/guide.md
+      # - Course 1: path/course-1.md
+      # - Course 2: path/course-2.md
+      # - Course 3: path/course-3.md
+      # - Course 4: path/course-4.md
