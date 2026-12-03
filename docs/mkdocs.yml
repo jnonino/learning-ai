@@ -1,0 +1,24 @@
+site_name: Learning AI
+site_url: https://jnonino.github.io/learning-ai/
+docs_dir: content
+
+# Repository settings
+repo_url: https://github.com/jnonino/learning-ai
+repo_name: jnonino/learning-ai
+edit_uri: edit/main/docs/content/
+
+theme:
+  name: material
+  features:
+    - content.action.edit
+
+plugins:
+  - search
+  - git-authors
+  - git-revision-date-localized:
+      enable_creation_date: true
+
+nav:
+  - Home: index.md
+  # - Guide:
+  #     - Getting Started: guide/getting-started.md
