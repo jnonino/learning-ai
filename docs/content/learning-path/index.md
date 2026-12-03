@@ -1,4 +1,7 @@
-# Program Guide
+---
+title: Learning Path
+description: This path is designed to help you learn the fundamentals of machine learning and artificial intelligence.
+---
 
 *Laptop-Scale Research Lab · Prepared for Julian · December 2026*
 

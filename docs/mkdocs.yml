@@ -18,17 +18,18 @@ theme:
   variant: modern
   features:
     - content.action.edit
+    - navigation.indexes
     - navigation.instant
     - navigation.instant.prefetch
     - navigation.instant.progress
     - navigation.path
     - navigation.sections
-    - navigation.tabs
-    - navigation.tabs.sticky
+    # - navigation.tabs
+    # - navigation.tabs.sticky
     - navigation.top
     - navigation.tracking
     - toc.follow
-    - toc.integrate
+    # - toc.integrate
   palette:
     - media: "(prefers-color-scheme)"
       toggle:
@@ -50,12 +51,3 @@ plugins:
   - git-authors
   - git-revision-date-localized:
       enable_creation_date: true
-
-nav:
-  - Learning AI: index.md
-  - Path:
-      - Guide: path/guide.md
-      # - Course 1: path/course-1.md
-      # - Course 2: path/course-2.md
-      # - Course 3: path/course-3.md
-      # - Course 4: path/course-4.md
