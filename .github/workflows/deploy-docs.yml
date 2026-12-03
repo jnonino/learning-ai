@@ -1,0 +1,43 @@
+name: Deploy MkDocs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - '.github/workflows/deploy-docs.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    name: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Record date and time
+        run: |
+          echo "#####"
+          echo "Current date and time: $(date)"
+          echo "#####"
+
+      - name: Checkout code
+        uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Install Python
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.15'
+
+      - name: Install Python dependencies
+        run: pip install -r docs/requirements.txt
+
+      - name: Deploy MkDocs project to GitHub Pages
+        run: mkdocs gh-deploy --force --config-file docs/mkdocs.yml
