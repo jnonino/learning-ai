@@ -54,7 +54,8 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     permissions:
-      pages: write # This is to deploy GitHub Pages
+      id-token: write # To get the right token to deploy to GitHub Pages
+      pages: write    # This is to deploy GitHub Pages
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
