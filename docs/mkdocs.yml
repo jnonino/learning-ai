@@ -18,6 +18,17 @@ theme:
   variant: modern
   features:
     - content.action.edit
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.instant.progress
+    - navigation.path
+    - navigation.sections
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.tracking
+    - toc.follow
+    - toc.integrate
   palette:
     - media: "(prefers-color-scheme)"
       toggle:
