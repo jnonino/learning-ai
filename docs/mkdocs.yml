@@ -8,9 +8,24 @@ repo_name: jnonino/learning-ai
 edit_uri: edit/main/docs/content/
 
 theme:
-  variant: classic
+  variant: modern
   features:
     - content.action.edit
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: lucide/sun-moon
+        name: System
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: lucide/sun
+        name: Light
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: lucide/moon
+        name: Dark
 
 plugins:
   - search
