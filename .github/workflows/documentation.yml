@@ -21,8 +21,8 @@ permissions:
   contents: read
 
 jobs:
-  build:
-    name: build
+  build-docs:
+    name: build-docs
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -56,10 +56,10 @@ jobs:
         with:
           path: docs/site
 
-  deploy:
-    name: deploy
+  deploy-docs:
+    name: deploy-docs
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-    needs: build
+    needs: build-docs
     runs-on: ubuntu-latest
     permissions:
       id-token: write # To get the right token to deploy to GitHub Pages
