@@ -3,11 +3,9 @@ title: Learning Path
 description: This path is designed to help you learn the fundamentals of machine learning and artificial intelligence.
 ---
 
-*Laptop-Scale Research Lab - December 2026*
-
 How the program works: the goal, the courses and their order, the lesson rhythm, the math track, reviews, mentoring, writing, the portfolio, compute and the road to a research-engineer role.
 
-> Read this first. Each course has its own document; this guide holds the rules they share. Program v4.0 replaces v3.2 (section 17 lists what changed).
+> Read this first. Each course has its own document; this guide holds the rules they share.
 
 ## The program in one page
 
