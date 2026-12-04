@@ -13,9 +13,17 @@ extra:
   analytics:
     provider: google
     property: G-2HGW1T1KSP
+  tags:
+    Blog Post: blog-post
+    Buffer Lesson: buffer-lesson
+    Demo: demo
+    Milestone Lesson: milestone-lesson
+    Mission Lesson: mission-lesson
+    Release: release
+    Skills Checkpoint: skills-checkpoint
 
 theme:
-  variant: modern
+  variant: classic
   features:
     - content.action.edit
     - navigation.indexes
@@ -29,6 +37,15 @@ theme:
     - navigation.top
     - navigation.tracking
     - toc.follow
+  icon:
+    tag:
+      blog-post: material/post-outline
+      buffer-lesson: material/timer-sand
+      demo: material/play-circle-outline
+      milestone-lesson: material/flag-checkered
+      mission-lesson: material/target
+      release: material/rocket-launch
+      skills-checkpoint: material/certificate-outline
   palette:
     - media: "(prefers-color-scheme)"
       toggle:
@@ -51,6 +68,7 @@ plugins:
   - git-revision-date-localized:
       enable_creation_date: true
   - search
+  - tags
 
 nav:
   - Home: index.md
@@ -62,18 +80,18 @@ nav:
           - learning-path/course-1/index.md
           - An agent from scratch:
               - learning-path/course-1/module-1/index.md
-              # - Lesson 1: learning-path/course-1/module-1/lesson-01.md
-              # - Lesson 2: learning-path/course-1/module-1/lesson-02.md
-              # - Lesson 3: learning-path/course-1/module-1/lesson-03.md
-              # - Lesson 4: learning-path/course-1/module-1/lesson-04.md
-              # - Lesson 5: learning-path/course-1/module-1/lesson-05.md
-              # - Lesson 6: learning-path/course-1/module-1/lesson-06.md
-              # - Lesson 7: learning-path/course-1/module-1/lesson-07.md
-              # - Lesson 8: learning-path/course-1/module-1/lesson-08.md
-              # - Lesson 9: learning-path/course-1/module-1/lesson-09.md
-              # - Lesson 10: learning-path/course-1/module-1/lesson-10.md
-              # - Lesson 11: learning-path/course-1/module-1/lesson-11.md
-              # - Lesson 12: learning-path/course-1/module-1/lesson-12.md
+              - Lesson 1: learning-path/course-1/module-1/lesson-01.md
+              - Lesson 2: learning-path/course-1/module-1/lesson-02.md
+              - Lesson 3: learning-path/course-1/module-1/lesson-03.md
+              - Lesson 4: learning-path/course-1/module-1/lesson-04.md
+              - Lesson 5: learning-path/course-1/module-1/lesson-05.md
+              - Lesson 6: learning-path/course-1/module-1/lesson-06.md
+              - Lesson 7: learning-path/course-1/module-1/lesson-07.md
+              - Lesson 8: learning-path/course-1/module-1/lesson-08.md
+              - Lesson 9: learning-path/course-1/module-1/lesson-09.md
+              - Lesson 10: learning-path/course-1/module-1/lesson-10.md
+              - Lesson 11: learning-path/course-1/module-1/lesson-11.md
+              - Lesson 12: learning-path/course-1/module-1/lesson-12.md
           - What the model actually outputs:
               - learning-path/course-1/module-2/index.md
               # - Lesson 1: learning-path/course-1/module-2/lesson-01.md
