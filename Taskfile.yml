@@ -2,6 +2,6 @@ version: '3'
 
 tasks:
   docs-preview:
-    desc: Preview the MkDocs site with live reload
+    desc: Preview the docs site with live reload
     cmds:
       - uv run --no-project --with-requirements docs/requirements.txt zensical serve --config-file docs/mkdocs.yml
