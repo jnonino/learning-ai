@@ -58,7 +58,7 @@ nav:
       - blog/index.md
   - Learning Path:
       - Guide: learning-path/guide.md
-      - 1- Agents and Models:
+      - Agents and Models:
           - learning-path/course-1/index.md
           - An agent from scratch:
               - learning-path/course-1/module-1/index.md
@@ -116,7 +116,7 @@ nav:
               # - Lesson 10: learning-path/course-1/module-4/lesson-10.md
               # - Lesson 11: learning-path/course-1/module-4/lesson-11.md
               # - Lesson 12: learning-path/course-1/module-4/lesson-12.md
-      - 2- Training Models:
+      - Training Models:
           - learning-path/course-2/index.md
           - Machine learning beyond neural networks:
               - learning-path/course-2/module-1/index.md
@@ -126,7 +126,7 @@ nav:
               - learning-path/course-2/module-3/index.md
           - Post-training and evaluation:
               - learning-path/course-2/module-4/index.md
-      - 3- Scale, RL and Generative Models:
+      - Scale, RL and Generative Models:
           - learning-path/course-3/index.md
           - Systems for training and inference:
               - learning-path/course-3/module-1/index.md
@@ -136,7 +136,7 @@ nav:
               - learning-path/course-3/module-3/index.md
           - Probabilistic and generative modelling:
               - learning-path/course-3/module-4/index.md
-      - 4- Understanding Models:
+      - Understanding Models:
           - learning-path/course-4/index.md
           - Looking inside:
               - learning-path/course-4/module-1/index.md
