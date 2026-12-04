@@ -1,10 +1,8 @@
 site_name: Learning AI
 site_url: https://jnonino.github.io/learning-ai/
+site_author: Julian Nonino
 docs_dir: content
-
-copyright: "&copy; 2026 Julian Nonino"
-
-# Repository settings
+copyright: "Copyright &copy; 2026 Julian Nonino"
 repo_url: https://github.com/jnonino/learning-ai
 repo_name: jnonino/learning-ai
 edit_uri: edit/main/docs/content/
@@ -13,6 +11,13 @@ extra:
   analytics:
     provider: google
     property: G-2HGW1T1KSP
+  social:
+    - icon: fontawesome/brands/github
+      name: GitHub Profile
+      link: https://github.com/jnonino
+    - icon: fontawesome/brands/linkedin
+      name: LinkedIn Profile
+      link: https://www.linkedin.com/in/jnonino/
   tags:
     Blog Post: blog-post
     Buffer Lesson: buffer-lesson
@@ -26,6 +31,7 @@ theme:
   variant: classic
   features:
     - content.action.edit
+    - content.action.view
     - navigation.indexes
     - navigation.instant
     - navigation.instant.prefetch
@@ -48,6 +54,7 @@ theme:
       skills-checkpoint: material/certificate-outline
   palette:
     - media: "(prefers-color-scheme)"
+      scheme: default
       toggle:
         icon: lucide/sun-moon
         name: System
@@ -69,6 +76,12 @@ plugins:
       enable_creation_date: true
   - search
   - tags
+
+validation:
+  invalid_link_anchors: true
+  invalid_links: true
+
+strict: true
 
 nav:
   - Home: index.md
