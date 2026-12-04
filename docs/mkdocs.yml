@@ -21,9 +21,12 @@ extra:
   tags:
     Blog Post: blog-post
     Buffer Lesson: buffer-lesson
+    Contribution: contribution
     Demo: demo
+    Learning Artefact: learning-artefact
     Milestone Lesson: milestone-lesson
     Mission Lesson: mission-lesson
+    Paper Reproduction: paper-reproduction
     Release: release
     Skills Checkpoint: skills-checkpoint
 
@@ -47,9 +50,12 @@ theme:
     tag:
       blog-post: material/post-outline
       buffer-lesson: material/timer-sand
+      contribution: material/source-pull
       demo: material/play-circle-outline
+      learning-artefact: material/lightbulb-on-outline
       milestone-lesson: material/flag-checkered
       mission-lesson: material/target
+      paper-reproduction: material/file-document-check-outline
       release: material/rocket-launch
       skills-checkpoint: material/certificate-outline
   palette:
