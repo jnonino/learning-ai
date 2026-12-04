@@ -5,7 +5,7 @@ hide:
   - toc
 ---
 
-To be completed.
+Nothing here yet. This page will eventually contain a showcase of projects and work completed during the learning path.
 
 <!-- <div class="grid cards" markdown>
 
