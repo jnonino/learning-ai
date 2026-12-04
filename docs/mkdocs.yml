@@ -113,46 +113,46 @@ nav:
               - Lesson 12: learning-path/course-1/module-1/lesson-12.md
           - What the model actually outputs:
               - learning-path/course-1/module-2/index.md
-              # - Lesson 1: learning-path/course-1/module-2/lesson-01.md
-              # - Lesson 2: learning-path/course-1/module-2/lesson-02.md
-              # - Lesson 3: learning-path/course-1/module-2/lesson-03.md
-              # - Lesson 4: learning-path/course-1/module-2/lesson-04.md
-              # - Lesson 5: learning-path/course-1/module-2/lesson-05.md
-              # - Lesson 6: learning-path/course-1/module-2/lesson-06.md
-              # - Lesson 7: learning-path/course-1/module-2/lesson-07.md
-              # - Lesson 8: learning-path/course-1/module-2/lesson-08.md
-              # - Lesson 9: learning-path/course-1/module-2/lesson-09.md
-              # - Lesson 10: learning-path/course-1/module-2/lesson-10.md
-              # - Lesson 11: learning-path/course-1/module-2/lesson-11.md
-              # - Lesson 12: learning-path/course-1/module-2/lesson-12.md
+              # - Lesson 13: learning-path/course-1/module-2/lesson-13.md
+              # - Lesson 14: learning-path/course-1/module-2/lesson-14.md
+              # - Lesson 15: learning-path/course-1/module-2/lesson-15.md
+              # - Lesson 16: learning-path/course-1/module-2/lesson-16.md
+              # - Lesson 17: learning-path/course-1/module-2/lesson-17.md
+              # - Lesson 18: learning-path/course-1/module-2/lesson-18.md
+              # - Lesson 19: learning-path/course-1/module-2/lesson-19.md
+              # - Lesson 20: learning-path/course-1/module-2/lesson-20.md
+              # - Lesson 21: learning-path/course-1/module-2/lesson-21.md
+              # - Lesson 22: learning-path/course-1/module-2/lesson-22.md
+              # - Lesson 23: learning-path/course-1/module-2/lesson-23.md
+              # - Lesson 24: learning-path/course-1/module-2/lesson-24.md
           - How models learn:
               - learning-path/course-1/module-3/index.md
-              # - Lesson 1: learning-path/course-1/module-3/lesson-01.md
-              # - Lesson 2: learning-path/course-1/module-3/lesson-02.md
-              # - Lesson 3: learning-path/course-1/module-3/lesson-03.md
-              # - Lesson 4: learning-path/course-1/module-3/lesson-04.md
-              # - Lesson 5: learning-path/course-1/module-3/lesson-05.md
-              # - Lesson 6: learning-path/course-1/module-3/lesson-06.md
-              # - Lesson 7: learning-path/course-1/module-3/lesson-07.md
-              # - Lesson 8: learning-path/course-1/module-3/lesson-08.md
-              # - Lesson 9: learning-path/course-1/module-3/lesson-09.md
-              # - Lesson 10: learning-path/course-1/module-3/lesson-10.md
-              # - Lesson 11: learning-path/course-1/module-3/lesson-11.md
-              # - Lesson 12: learning-path/course-1/module-3/lesson-12.md
+              # - Lesson 25: learning-path/course-1/module-3/lesson-25.md
+              # - Lesson 26: learning-path/course-1/module-3/lesson-26.md
+              # - Lesson 27: learning-path/course-1/module-3/lesson-27.md
+              # - Lesson 28: learning-path/course-1/module-3/lesson-28.md
+              # - Lesson 29: learning-path/course-1/module-3/lesson-29.md
+              # - Lesson 30: learning-path/course-1/module-3/lesson-30.md
+              # - Lesson 31: learning-path/course-1/module-3/lesson-31.md
+              # - Lesson 32: learning-path/course-1/module-3/lesson-32.md
+              # - Lesson 33: learning-path/course-1/module-3/lesson-33.md
+              # - Lesson 34: learning-path/course-1/module-3/lesson-34.md
+              # - Lesson 34: learning-path/course-1/module-3/lesson-35.md
+              # - Lesson 36: learning-path/course-1/module-3/lesson-36.md
           - Your own Transformer, inside your agent:
               - learning-path/course-1/module-4/index.md
-              # - Lesson 1: learning-path/course-1/module-4/lesson-01.md
-              # - Lesson 2: learning-path/course-1/module-4/lesson-02.md
-              # - Lesson 3: learning-path/course-1/module-4/lesson-03.md
-              # - Lesson 4: learning-path/course-1/module-4/lesson-04.md
-              # - Lesson 5: learning-path/course-1/module-4/lesson-05.md
-              # - Lesson 6: learning-path/course-1/module-4/lesson-06.md
-              # - Lesson 7: learning-path/course-1/module-4/lesson-07.md
-              # - Lesson 8: learning-path/course-1/module-4/lesson-08.md
-              # - Lesson 9: learning-path/course-1/module-4/lesson-09.md
-              # - Lesson 10: learning-path/course-1/module-4/lesson-10.md
-              # - Lesson 11: learning-path/course-1/module-4/lesson-11.md
-              # - Lesson 12: learning-path/course-1/module-4/lesson-12.md
+              # - Lesson 37: learning-path/course-1/module-4/lesson-37.md
+              # - Lesson 38: learning-path/course-1/module-4/lesson-38.md
+              # - Lesson 39: learning-path/course-1/module-4/lesson-39.md
+              # - Lesson 40: learning-path/course-1/module-4/lesson-40.md
+              # - Lesson 41: learning-path/course-1/module-4/lesson-41.md
+              # - Lesson 42: learning-path/course-1/module-4/lesson-42.md
+              # - Lesson 43: learning-path/course-1/module-4/lesson-43.md
+              # - Lesson 44: learning-path/course-1/module-4/lesson-44.md
+              # - Lesson 45: learning-path/course-1/module-4/lesson-45.md
+              # - Lesson 46: learning-path/course-1/module-4/lesson-46.md
+              # - Lesson 47: learning-path/course-1/module-4/lesson-47.md
+              # - Lesson 48: learning-path/course-1/module-4/lesson-48.md
       - Training Models:
           - learning-path/course-2/index.md
           - Machine learning beyond neural networks:
