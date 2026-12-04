@@ -3,7 +3,7 @@ title: Learning Path
 description: This path is designed to help you learn the fundamentals of machine learning and artificial intelligence.
 ---
 
-*Laptop-Scale Research Lab · Prepared for Julian · December 2026*
+*Laptop-Scale Research Lab - December 2026*
 
 How the program works: the goal, the courses and their order, the lesson rhythm, the math track, reviews, mentoring, writing, the portfolio, compute and the road to a research-engineer role.
 
@@ -159,14 +159,17 @@ At the end of every course:
 
 What you build has to convince someone who has never met you. That takes more than code that runs.
 
-- **A portfolio page**, in English, updated at every milestone: one line per artifact, what it shows you can do, a link, and its honest label.
+- **A portfolio page**, updated at every milestone: one line per artifact, what it shows you can do, a link, and its honest label.
 - **Proof standards for every release:**
   - *Verified:* tests against a reference implementation or a hand-computed case.
   - *Reproducible:* one command regenerates every number and figure.
   - *Measured:* results come with uncertainty and the number of seeds or tasks.
   - *Honest:* the README says what it is (learning artifact, reproduction, contribution), what it is not, and what failed.
-- **Depth over count.** A reviewer will open one repository, not twelve. At each course review, choose the one artifact you would show first and spend a buffer lesson making it excellent.
-- **Writing is part of the proof.** One post per module (≤1,500 words): The problem · Intuition · The mathematics · Implementation · Results · What went wrong · References. Research notes, reproduction reports and papers.
+- **Writing is part of the proof.**
+  - One post per module (≤1,500 words): The problem, Intuition, The mathematics, Implementation, Results, What went wrong, References.
+  - Research notes.
+  - Reproduction reports.
+  - Papers.
 - **Lab notebook every lesson** (notes/lessons/lNN.md) and **paper log every lesson** (papers/log.md).
 
 ## Reading and research methods
