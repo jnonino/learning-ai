@@ -30,7 +30,8 @@ Card et al. 2020, ["With Little Power Comes Great Responsibility"](https://arxiv
 
 ## Mission
 
-A small statistics module for your lab, each function tested on simulated data where you know the truth: mean and standard error, a normal-approximation interval, a bootstrap interval that resamples tasks, a paired bootstrap for the difference between two systems, and a power simulator. With it you write a one-page power table that decides the size of your eval set.
+- A small statistics module for your lab, each function tested on simulated data where you know the truth: mean and standard error, a normal-approximation interval, a bootstrap interval that resamples tasks, a paired bootstrap for the difference between two systems, and a power simulator. With it you write a one-page power table that decides the size of your eval set.
+- Math track activities.
 
 ## Checkpoints
 

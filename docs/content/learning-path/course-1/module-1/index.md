@@ -34,9 +34,9 @@ Research assistant v1: a command-line agent you wrote from scratch (no agent fra
 
 Writing and creating all of this by hand is useful, first for your learning process, and second because it gives you a small, readable agent harness with nothing hidden. You can see every message that flows through it, and you can explain every line of code. You will use it in every lesson from now on, and readers who want a small, readable agent harness with nothing hidden will find it useful too.
 
+## Post for this module
 
-- **Post this module (Spanish):** Construí un agente de investigación desde cero (sin frameworks)
-- **Research element:** a power analysis before your first evaluation, then the evaluation itself: your tasks × 3 runs on a local model vs a paid API model, with task-clustered 95% confidence intervals and a paired comparison.
+Title: *"I built a research assistant from scratch (no frameworks)"*.
 
 ## Skills Checkpoint
 

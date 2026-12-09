@@ -10,7 +10,8 @@ Something in this module overflowed? That is normal. Close it properly before th
 
 ## Mission
 
-Every core done-when of the module is met, or consciously moved with a reason. Your overrun factor (actual hours/5.5, median over Lessons 1–10).
+- Every core done-when of the module is met, or consciously moved with a reason. Your overrun factor (actual hours/5.5, median over Lessons 1–10).
+- Math track activities if any pending.
 
 ## Checkpoints
 

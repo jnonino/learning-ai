@@ -28,7 +28,8 @@ Jimenez et al. 2023, ["SWE-bench: Can Language Models Resolve Real-World GitHub 
 
 ## Mission
 
-An eval suite for your assistant, 40 tasks with automatically checkable answers (retrieval, citation, calculation, multi-step), run 3 times per task on your local model and on one paid API model, reported in one table using your Lesson 9 functions.
+- An eval suite for your assistant, 40 tasks with automatically checkable answers (retrieval, citation, calculation, multi-step), run 3 times per task on your local model and on one paid API model, reported in one table using your Lesson 9 functions.
+- Math track activities.
 
 ## Checkpoints
 

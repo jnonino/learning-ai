@@ -27,7 +27,8 @@ Guu et al. 2020, ["REALM: Retrieval-Augmented Language Model Pre-Training"](http
 
 ## Mission
 
-Your assistant answers questions about your library with quoted citations (paper, section), and an automatic check verifies that every quoted span really appears in the cited chunk.
+- Your assistant answers questions about your library with quoted citations (paper, section), and an automatic check verifies that every quoted span really appears in the cited chunk.
+- Math track activities.
 
 ## Checkpoints
 

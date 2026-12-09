@@ -32,7 +32,8 @@ Mikolov et al. 2013, ["Efficient Estimation of Word Representations in Vector Sp
 
 ## Mission
 
-A paper library and its index. One command downloads an arXiv paper by ID, extracts the text and splits it into chunks with provenance (paper, section, page). Every chunk is embedded with a local embedding model, stored as a NumPy matrix, and searched by cosine similarity, no vector database.
+- A paper library and its index. One command downloads an arXiv paper by ID, extracts the text and splits it into chunks with provenance (paper, section, page). Every chunk is embedded with a local embedding model, stored as a NumPy matrix, and searched by cosine similarity, no vector database.
+- Math track activities.
 
 ## Checkpoints
 

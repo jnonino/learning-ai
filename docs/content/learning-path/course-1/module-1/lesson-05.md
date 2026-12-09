@@ -28,7 +28,8 @@ Greshake et al. 2023, ["Not what you've signed up for: Compromising Real-World L
 
 ## Mission
 
-A *run_python* tool that executes model-written code in an isolated container (no network, time and memory limits, only a scratch folder), returns output and errors to the agent, and contains five deliberately dangerous snippets.
+- A *run_python* tool that executes model-written code in an isolated container (no network, time and memory limits, only a scratch folder), returns output and errors to the agent, and contains five deliberately dangerous snippets.
+- Math track activities.
 
 ## Checkpoints
 

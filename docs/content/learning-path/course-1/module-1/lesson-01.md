@@ -29,12 +29,13 @@ Bommasani et al. 2021, ["On the Opportunities and Risks of Foundation Models"](h
 
 ## Mission
 
-A "lab" repository with tests and CI; a local model (for example Qwen3 8B in 4-bit) running behind a local server; and a small script that sends a prompt over HTTP and prints the reply with timing and token counts.
+- A "lab" repository with tests and CI; a local model (for example Qwen3 8B in 4-bit) running behind a local server; and a small script that sends a prompt over HTTP and prints the reply with timing and token counts.
+- Math track activities.
 
 ## Checkpoints
 
 - S1: You can explain in your own words what a language model does at inference time (text in, tokens, next-token prediction, text out) and what the local server adds.
-- S2: Your repo layout is decided and documented in the README; ADVISOR.md, notes/ideas.md, notes/recall.md and papers/log.md exist (templates in the Program Guide).
+- S2: Your repo layout is decided and documented in the README, notes/ideas.md, notes/recall.md and papers/log.md exist (templates in the Program Guide).
 - S3: The local model answers prompts from your script; you have recorded tokens per second for three prompt lengths.
 - S4: Tests and CI run on every push, including one test that uses a fake model so CI never needs the real one.
 - S5: You have a lab-notebook entry, an idea log, one recall question, and a paragraph toward the module's post.
