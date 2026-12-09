@@ -29,7 +29,8 @@ Brown et al. 2020, ["Language Models are Few-Shot Learners"](https://arxiv.org/a
 
 ## Mission
 
-A command-line chat with your local model in which your code keeps the conversation, streams replies, shows token usage per turn, and warns before the context window fills up.
+- A command-line chat with your local model in which your code keeps the conversation, streams replies, shows token usage per turn, and warns before the context window fills up.
+- Math track activities.
 
 ## Checkpoints
 

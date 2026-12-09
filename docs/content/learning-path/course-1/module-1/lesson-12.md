@@ -18,6 +18,7 @@ Shipping turns your notes into something you and others can run, and the skill c
 - The module's post (≤1,500 words) is published
 - The skills checkpoint and module review are done
 - The portfolio page has its first entry.
+- Math track completed.
 
 ## Checkpoints
 

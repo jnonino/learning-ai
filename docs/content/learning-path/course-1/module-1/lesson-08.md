@@ -28,7 +28,8 @@ Yao et al. 2023, ["Tree of Thoughts: Deliberate Problem Solving with Large Langu
 
 ## Mission
 
-Your assistant handles multi-step research tasks (for example: find the three papers in your library about a topic, compare their methods, and compute a number from one table) with a visible plan, a step budget, full traces saved to disk, and your confirmation before any action that writes outside its scratch folder.
+- Your assistant handles multi-step research tasks (for example: find the three papers in your library about a topic, compare their methods, and compute a number from one table) with a visible plan, a step budget, full traces saved to disk, and your confirmation before any action that writes outside its scratch folder.
+- Math track activities.
 
 ## Checkpoints
 

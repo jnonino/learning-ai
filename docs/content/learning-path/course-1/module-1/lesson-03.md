@@ -28,7 +28,8 @@ Willard & Louf 2023, ["Efficient Guided Generation for Large Language Models"](h
 
 ## Mission
 
-A function that asks the model for an answer matching a schema (for example a paper's title, authors, year and three key claims), validates it, retries with the validation error when it fails, and reports its failure rate.
+- A function that asks the model for an answer matching a schema (for example a paper's title, authors, year and three key claims), validates it, retries with the validation error when it fails, and reports its failure rate.
+- Math track activities.
 
 ## Checkpoints
 

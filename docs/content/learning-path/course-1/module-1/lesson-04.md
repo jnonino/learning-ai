@@ -29,7 +29,8 @@ Karpas et al. 2022, ["MRKL Systems: A modular, neuro-symbolic architecture"](htt
 
 ## Mission
 
-Your research assistant can call two tools, a calculator and a notes search over a folder of text files, chosen by the model, executed by your harness, with results fed back until the task is done.
+- Your research assistant can call two tools, a calculator and a notes search over a folder of text files, chosen by the model, executed by your harness, with results fed back until the task is done.
+- Math track activities.
 
 ## Checkpoints
 
