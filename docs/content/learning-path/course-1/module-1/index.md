@@ -16,7 +16,7 @@ Research assistant v1: a command-line agent you wrote from scratch (no agent fra
 
 ## Vehicles (replace freely)
 
-- Ollama or mlx-lm
+- Ollama
 - Qwen3
 - Docker
 - PyMuPDF
@@ -50,7 +50,7 @@ By the milestone lesson you can say:
 
 ## Math Track - Linear Algebra I
 
-- [*Mathematics for Machine Learning*](https://mml-book.github.io/), Deisenroth, Faisal & Ong. Chapters 2–3, "Linear Algebra" and "Principal Component Analysis" (free PDF).
+- [*Mathematics for Machine Learning*](https://mml-book.github.io/), Deisenroth, Faisal & Ong. Chapters 2–3, "Linear Algebra" and "Principal Component Analysis".
 - [*Essence of Linear Algebra* (3Blue1Brown)](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab).
 
 | Lessons | Read | Exercises |
