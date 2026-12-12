@@ -50,7 +50,7 @@ By the milestone lesson you can say:
 
 - [*Introduction to Probability*](https://stat110.hsites.harvard.edu/?googsrc=ai-uk), Blitzstein & Hwang.
 -  MML ch. 6 as a second view)
-- - [*Mathematics for Machine Learning*](https://mml-book.github.io/), Deisenroth, Faisal & Ong. Chapter 6, "Probability and Distribution".
+- [*Mathematics for Machine Learning*](https://mml-book.github.io/), Deisenroth, Faisal & Ong. Chapter 6, "Probability and Distribution".
 
 | Lessons | Read | Exercises |
 |---|---|---|
