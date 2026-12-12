@@ -113,9 +113,9 @@ nav:
               - Lesson 12: learning-path/course-1/module-1/lesson-12.md
           - What the model actually outputs:
               - learning-path/course-1/module-2/index.md
-              # - Lesson 13: learning-path/course-1/module-2/lesson-13.md
-              # - Lesson 14: learning-path/course-1/module-2/lesson-14.md
-              # - Lesson 15: learning-path/course-1/module-2/lesson-15.md
+              - Lesson 13: learning-path/course-1/module-2/lesson-13.md
+              - Lesson 14: learning-path/course-1/module-2/lesson-14.md
+              - Lesson 15: learning-path/course-1/module-2/lesson-15.md
               # - Lesson 16: learning-path/course-1/module-2/lesson-16.md
               # - Lesson 17: learning-path/course-1/module-2/lesson-17.md
               # - Lesson 18: learning-path/course-1/module-2/lesson-18.md
