@@ -23,6 +23,7 @@ extra:
     Buffer Lesson: buffer-lesson
     Contribution: contribution
     Demo: demo
+    Experiment Lesson: experiment-lesson
     Learning Artefact: learning-artefact
     Milestone Lesson: milestone-lesson
     Mission Lesson: mission-lesson
@@ -52,6 +53,7 @@ theme:
       buffer-lesson: material/timer-sand
       contribution: material/source-pull
       demo: material/play-circle-outline
+      experiment-lesson: material/flask-outline
       learning-artefact: material/lightbulb-on-outline
       milestone-lesson: material/flag-checkered
       mission-lesson: material/target
@@ -116,10 +118,10 @@ nav:
               - Lesson 13: learning-path/course-1/module-2/lesson-13.md
               - Lesson 14: learning-path/course-1/module-2/lesson-14.md
               - Lesson 15: learning-path/course-1/module-2/lesson-15.md
-              # - Lesson 16: learning-path/course-1/module-2/lesson-16.md
-              # - Lesson 17: learning-path/course-1/module-2/lesson-17.md
-              # - Lesson 18: learning-path/course-1/module-2/lesson-18.md
-              # - Lesson 19: learning-path/course-1/module-2/lesson-19.md
+              - Lesson 16: learning-path/course-1/module-2/lesson-16.md
+              - Lesson 17: learning-path/course-1/module-2/lesson-17.md
+              - Lesson 18: learning-path/course-1/module-2/lesson-18.md
+              - Lesson 19: learning-path/course-1/module-2/lesson-19.md
               # - Lesson 20: learning-path/course-1/module-2/lesson-20.md
               # - Lesson 21: learning-path/course-1/module-2/lesson-21.md
               # - Lesson 22: learning-path/course-1/module-2/lesson-22.md
