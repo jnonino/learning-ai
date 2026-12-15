@@ -20,7 +20,7 @@ A research assistant must find the right paragraph among thousands. Embeddings t
 ## Materials
 
 - 3Blue1Brown, [*Essence of Linear Algebra*](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab), chapters 1–3 (you are watching these in the math track)
-- Jurafsky & Martin, [*Speech and Language Processing* (3rd ed. draft, free)](https://web.stanford.edu/~jurafsky/slp3/), chapter "Vector Semantics and Embeddings", the sections up to cosine similarity
+- Jurafsky & Martin, [*Speech and Language Processing*](https://web.stanford.edu/~jurafsky/slp3/), chapter "Vector Semantics and Embeddings", the sections up to cosine similarity
 - Chip Huyen 2025, [*AI Engineering*](https://www.oreilly.com/library/view/ai-engineering/9781098166298/), chapter 6 "RAG and Agents", the section on chunking
 - [arXiv API User's Manual](https://info.arxiv.org/help/api/user-manual.html), the basics and the rate-limit guidance
 - [PyMuPDF documentation](https://pymupdf.readthedocs.io/en/latest/), text extraction
