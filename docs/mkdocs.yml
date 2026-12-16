@@ -91,6 +91,14 @@ validation:
 
 strict: true
 
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
 nav:
   - Home: index.md
   - Blog:
@@ -129,8 +137,8 @@ nav:
               - Lesson 24: learning-path/course-1/module-2/lesson-24.md
           - How models learn:
               - learning-path/course-1/module-3/index.md
-              # - Lesson 25: learning-path/course-1/module-3/lesson-25.md
-              # - Lesson 26: learning-path/course-1/module-3/lesson-26.md
+              - Lesson 25: learning-path/course-1/module-3/lesson-25.md
+              - Lesson 26: learning-path/course-1/module-3/lesson-26.md
               # - Lesson 27: learning-path/course-1/module-3/lesson-27.md
               # - Lesson 28: learning-path/course-1/module-3/lesson-28.md
               # - Lesson 29: learning-path/course-1/module-3/lesson-29.md
