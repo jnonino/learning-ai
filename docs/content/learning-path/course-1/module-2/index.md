@@ -31,7 +31,7 @@ An agent inspector inside your harness: for any agent step it shows the tokens t
 
 This is to learn what an LLM really produces (inspector: learning artifact). And determine whether position effects in long context hold for small local models (the reproduction report).
 
-## Post this module
+## Post for this module
 
 Title: *"What a model really outputs, tokens, probabilities and context window"*.
 
