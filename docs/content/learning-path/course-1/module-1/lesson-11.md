@@ -10,20 +10,20 @@ Something in this module overflowed? That is normal. Close it properly before th
 
 ## Mission
 
-- Every core done-when of the module is met, or consciously moved with a reason. Your overrun factor (actual hours/5.5, median over Lessons 1–10).
+- Every core done-when of the module is met, or consciously moved with a reason. Shaky skills from the last checkpoint are reviewed.
 - Math track activities if any pending.
 
 ## Checkpoints
 
-- S1: List open items and compute your overrun factor. Under 1.3 is acceptable.
+- S1: List open items. Redo one derivation from a skill marked shaky.
 - S2–S4: Close the most important items, or take a side quest.
 - S5: Outline of the module's post from your S5 paragraphs.
 
 ## Side quests
 
-- **A - The Model Context Protocol**: write a minimal server (stdio, JSON-RPC) that exposes your calculator and notes search, and a client in your harness. Read the specification's overview and "Tools" section first, and note which version you implemented.
-- **B — Contextual retrieval**: add contextual chunk prefixes (Anthropic 2024) and measure `recall@5` again.
-- **C — A minimal web interface for your assistant**.
+- **A- The Model Context Protocol**: write a minimal server (stdio, JSON-RPC) that exposes your calculator and notes search, and a client in your harness. Read the specification's overview and "Tools" section first, and note which version you implemented.
+- **B- Contextual retrieval**: add contextual chunk prefixes (Anthropic 2024) and measure `recall@5` again.
+- **C- A minimal web interface for your assistant**.
 
 ## Guiding questions
 
@@ -36,5 +36,4 @@ Something in this module overflowed? That is normal. Close it properly before th
 ## Done when
 
 - No unexplained open items.
-- The overrun factor is recorded.
 - The post outline exists.

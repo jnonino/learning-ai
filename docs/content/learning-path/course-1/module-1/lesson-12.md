@@ -17,8 +17,8 @@ Shipping turns your notes into something you and others can run, and the skill c
 - Research assistant v1 is public with a 2-minute demo GIF, an summary and an honest label.
 - The module's post (≤1,500 words) is published
 - The skills checkpoint and module review are done
-- The portfolio page has its first entry.
-- Math track completed.
+- The portfolio page has its first entry
+- Math track completed
 
 ## Checkpoints
 
