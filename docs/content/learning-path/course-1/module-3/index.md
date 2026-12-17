@@ -44,7 +44,6 @@ By the milestone lesson you can say:
 
 ## Math Track - Vector Calculus and Eigenvalues
 
-**Math track — ** (MML ch. 5, ch. 3 and ch. 4)
 - [*Mathematics for Machine Learning*](https://mml-book.github.io/), Deisenroth, Faisal & Ong. Chapters 3, 4 and 5.
 
 | Lessons | Read | Exercises |

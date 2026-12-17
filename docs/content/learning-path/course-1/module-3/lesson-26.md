@@ -56,7 +56,7 @@ Robbins & Monro 1951, ["A Stochastic Approximation Method"](https://projecteucli
 
 ### Core
 
-- Gradient descent matches the closed form to \approx 10^{-6}$
+- Gradient descent matches the closed form to $\approx 10^{-6}$
 - The sweep plot shows convergence, oscillation and divergence, with the predicted threshold marked
 
 ### Stretch
