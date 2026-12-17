@@ -11,9 +11,9 @@ At every step a model outputs one score per token, the **logits**. *Softmax* tur
 ## Learn
 
 - Logits as unnormalized scores
-- Softmax and its properties (adding a constant changes nothing)
+- `Softmax` and its properties (adding a constant changes nothing)
 - Log-probabilities and why we work with logs
-- Numerical stability: the log-sum-exp trick
+- Numerical stability: the `log-sum-exp` trick
 - Reading the top next-token probabilities of a real model
 - Calibration: when a probability can be trusted as a probability
 

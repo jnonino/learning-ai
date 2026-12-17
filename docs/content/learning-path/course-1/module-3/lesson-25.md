@@ -28,7 +28,7 @@ Christopher Olah 2015, ["Calculus on Computational Graphs: Backpropagation"](htt
 
 ## Mission
 
-A `check_grad` tool (central differences, relative error) and hand-derived gradients for four functions, $\|Ax - b\|^2$, sigmoid, softmax and softmax cross-entropy, all verified on the CPU in float64.
+A `check_grad` tool (central differences, relative error) and hand-derived gradients for four functions, $\|Ax - b\|^2$, `sigmoid`, `softmax` and `softmax` cross-entropy, all verified on the CPU in float64.
 
 ## Checkpoints
 
@@ -53,7 +53,7 @@ A `check_grad` tool (central differences, relative error) and hand-derived gradi
 
 ### Core
 
-- All four gradients pass check_grad with relative error below $10^{-6}$
+- All four gradients pass `check_grad` with relative error below $10^{-6}$
 - The step-size plot is committed.
 
 ### Stretch
@@ -62,4 +62,4 @@ The Jacobian of softmax derived and checked.
 
 ## AI help
 
-Plotting only (the same for every lesson in this module).
+Plotting only.

@@ -23,7 +23,7 @@ An agent inspector inside your harness: for any agent step it shows the tokens t
 ## Hand-written core
 
 - The Byte Pair Encoding (BPE) trainer and tokenizer
-- The stable softmax
+- The stable `softmax`
 - Every sampler
 - The perplexity tool
 - Principal Component Analysis (PCA) from Singular Value Decomposition (SVD)
@@ -41,7 +41,7 @@ By the milestone lesson you can say:
 
 - I can explain tokenization and implement a byte-level BPE tokenizer.
 - I can use Bayes' rule and expectations on paper, and check an answer by simulation.
-- I can derive softmax and log-probabilities, and implement greedy, temperature, top-k and top-p sampling.
+- I can derive `softmax` and log-probabilities, and implement greedy, temperature, `top-k` and `top-p` sampling.
 - I can explain cross-entropy, perplexity, entropy and KL divergence with examples.
 - I can explain the context window, the KV cache and how to compute its memory cost.
 - I can design a paired experiment, write the analysis plan before running it, and report what it could and could not detect.
@@ -49,7 +49,6 @@ By the milestone lesson you can say:
 ## Math Track - Probability
 
 - [*Introduction to Probability*](https://stat110.hsites.harvard.edu/?googsrc=ai-uk), Blitzstein & Hwang.
--  MML ch. 6 as a second view)
 - [*Mathematics for Machine Learning*](https://mml-book.github.io/), Deisenroth, Faisal & Ong. Chapter 6, "Probability and Distribution".
 
 | Lessons | Read | Exercises |
