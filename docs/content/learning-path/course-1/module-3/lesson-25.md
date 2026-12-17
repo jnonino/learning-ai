@@ -58,7 +58,7 @@ A `check_grad` tool (central differences, relative error) and hand-derived gradi
 
 ### Stretch
 
-The Jacobian of softmax derived and checked.
+The Jacobian of `Softmax` derived and checked.
 
 ## AI help
 

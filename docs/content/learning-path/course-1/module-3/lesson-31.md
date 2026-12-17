@@ -45,7 +45,7 @@ Your framework gains `matmul`, `reshape`, `transpose`, `mean` and `logsumexp`, w
 
 ## If stuck
 
-- Derive the `matmul` backward for a 2×3 times 3×2 example by writing out every entry.
+- Derive the `matmul` backward for a $2\times3$ times $3\times2$ example by writing out every entry.
 
 ## Done when
 

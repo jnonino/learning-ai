@@ -11,7 +11,7 @@ A complete engine that trains a real neural network, small enough to understand 
 ## Learn
 
 - Neurons, layers and multilayer perceptrons
-- Nonlinearities (tanh, ReLU); why ReLU networks are piecewise linear
+- Nonlinearities (`tanh`, `ReLU`); why `ReLU` networks are piecewise linear
 - The training loop: forward, loss, zero_grad, backward, step
 - Testing an engine against a reference
 

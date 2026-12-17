@@ -29,14 +29,14 @@ Rumelhart, Hinton & Williams 1986, ["Learning representations by back-propagatin
 
 ## Mission
 
-Three backward passes done by hand on drawn graphs, and the first version of a scalar autograd Value class (+, ×, tanh) that reproduces them.
+Three backward passes done by hand on drawn graphs, and the first version of a scalar autograd Value class ($+$, $\times$, `tanh`) that reproduces them.
 
 ## Checkpoints
 
 - S1: You can explain why reverse mode is efficient for a scalar loss.
 - S2: Three graphs worked by hand.
 - S3: Value class with  $+$, $\times$ and `backward`.
-- S4: tanh added; code matches your hand results and `check_grad`.
+- S4: `tanh` added; code matches your hand results and `check_grad`.
 - S5: You have a lab-notebook entry, an idea log, one recall question, and a paragraph toward the module's post.
 
 ## Guiding questions

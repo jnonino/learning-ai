@@ -10,7 +10,7 @@ An agent inspector inside your harness: for any agent step it shows the tokens t
 
 - Subword tokenization
 - Probability (conditional probability, Bayes' rule, expectation)
-- The categorical distribution, *softmax* and log-probabilities
+- The categorical distribution, `Softmax` and log-probabilities
 - Entropy, cross-entropy and KL divergence
 - Pre-registered paired experiments
 - Matrices, projections and the Singular Value Decomposition (SVD)
@@ -64,7 +64,7 @@ By the milestone lesson you can say:
 | 13 | Tokens I: what the model actually reads | Mission |
 | 14 | Tokens II: your own BPE and chat templates | Mission |
 | 15 | Probability pit stop: random variables, expectation and Bayes | Mission |
-| 16 | Logits, softmax and log-probabilities | Mission |
+| 16 | Logits, `Softmax` and log-probabilities | Mission |
 | 17 | Sampling by hand | Mission |
 | 18 | Likelihood, perplexity and information | Mission |
 | 19 | Experiment: does decoding change your agent's success? | Mission |
