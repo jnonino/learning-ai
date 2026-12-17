@@ -65,4 +65,4 @@ The condition number before and after scaling, next to the number of steps to co
 
 ## AI help
 
-Plotting only (the same for every lesson in this module).
+Plotting only.

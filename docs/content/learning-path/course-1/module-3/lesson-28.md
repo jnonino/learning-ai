@@ -35,8 +35,8 @@ Three backward passes done by hand on drawn graphs, and the first version of a s
 
 - S1: You can explain why reverse mode is efficient for a scalar loss.
 - S2: Three graphs worked by hand.
-- S3: Value class with +, × and backward.
-- S4: tanh added; code matches your hand results and check_grad.
+- S3: Value class with  $+$, $\times$ and `backward`.
+- S4: tanh added; code matches your hand results and `check_grad`.
 - S5: You have a lab-notebook entry, an idea log, one recall question, and a paragraph toward the module's post.
 
 ## Guiding questions
@@ -60,4 +60,4 @@ A fourth graph with a value reused three times.
 
 ## AI help
 
-Plotting only (the same for every lesson in this module).
+Plotting only.

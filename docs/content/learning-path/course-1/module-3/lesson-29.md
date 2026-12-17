@@ -59,4 +59,4 @@ An animation of the decision boundary during training, for your post.
 
 ## AI help
 
-Plotting only (the same for every lesson in this module).
+Not needed.

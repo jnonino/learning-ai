@@ -10,7 +10,7 @@ Classification is the simplest "learning to decide". Training a router for your 
 
 ## Learn
 
-- Logistic regression and the sigmoid
+- Logistic regression and the `sigmoid`
 - Softmax regression for several classes
 - Maximum likelihood: why minimizing cross-entropy is maximizing the probability of the data
 - The gradient $p − y$
@@ -63,4 +63,4 @@ Ng & Jordan 2001, ["On Discriminative vs. Generative Classifiers: A comparison o
 
 ## AI help
 
-Plotting only (the same for every lesson in this module).
+Plotting only.
