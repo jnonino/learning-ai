@@ -6,19 +6,19 @@ tags:
 
 ## Why
 
-Classification is the simplest "learning to decide". Training a router for your own agent makes it useful immediately, and it is softmax and cross-entropy again, now learned.
+Classification is the simplest "learning to decide". Training a router for your own agent makes it useful immediately, and it is `Softmax` and cross-entropy again, now learned.
 
 ## Learn
 
 - Logistic regression and the `sigmoid`
-- Softmax regression for several classes
+- `Softmax` regression for several classes
 - Maximum likelihood: why minimizing cross-entropy is maximizing the probability of the data
 - The gradient $p − y$
 - Train/validation/test splits; accuracy and the confusion matrix
 
 ## Materials
 
-- [Stanford CS229 lecture notes](https://cs229.stanford.edu/main_notes.pdf), chapter 2, logistic and softmax regression
+- [Stanford CS229 lecture notes](https://cs229.stanford.edu/main_notes.pdf), chapter 2, logistic and `Softmax` regression
 - Jurafsky & Martin, [*Speech and Language Processing*](https://web.stanford.edu/~jurafsky/slp3/), chapter "Logistic Regression" — through the cross-entropy and gradient sections
 - Bishop, [*Pattern Recognition and Machine Learning*](https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf), section 4.3.2 (logistic regression), for the maximum-likelihood derivation
 
@@ -29,11 +29,11 @@ Ng & Jordan 2001, ["On Discriminative vs. Generative Classifiers: A comparison o
 ## Mission
 
 - About 200 labelled queries (which tool should handle them: search, calculator, run_python, none), partly taken from your agent traces
-- A softmax-regression router trained on their embeddings in NumPy, plugged into your harness behind a flag.
+- A `Softmax`-regression router trained on their embeddings in NumPy, plugged into your harness behind a flag.
 
 ## Checkpoints
 
-- S1: You can derive $p − y$ for softmax cross-entropy, and explain cross-entropy as a negative log-likelihood.
+- S1: You can derive $p − y$ for `Softmax` cross-entropy, and explain cross-entropy as a negative log-likelihood.
 - S2: Labelling guidelines and the data split are written. A model may draft queries; you label every one.
 - S3: The router trains and reports held-out accuracy with a confidence interval.
 - S4: Integrated in the harness; latency and success measured with and without it on your eval set.

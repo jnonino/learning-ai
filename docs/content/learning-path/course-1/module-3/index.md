@@ -38,9 +38,9 @@ By the milestone lesson you can say:
 
 - I can derive gradients with the chain rule and verify them numerically.
 - I can solve least squares in closed form, explain it as a projection, and explain when gradient descent on it diverges.
-- I can derive the gradient of softmax cross-entropy (p − y) from scratch, and explain cross-entropy as maximum likelihood.
+- I can derive the gradient of `Softmax` cross-entropy (p − y) from scratch, and explain cross-entropy as maximum likelihood.
 - I can implement backpropagation, from a scalar engine to tensors with broadcasting.
-- I can explain initialization, normalization and optimizers (SGD, momentum, Adam) and diagnose a network that doesn't train.
+- I can explain initialization, normalization and optimizers (`SGD`, momentum, `Adam`) and diagnose a network that doesn't train.
 
 ## Math Track - Vector Calculus and Eigenvalues
 
