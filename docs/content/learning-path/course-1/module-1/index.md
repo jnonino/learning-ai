@@ -48,7 +48,7 @@ By the milestone lesson you can say:
 - I can explain embeddings and cosine similarity, and build a vector index without a library.
 - I can compute a standard error and a confidence interval, explain the bootstrap, and say how small a difference my eval can detect.
 
-## Math Track - Linear Algebra I
+## Math track - Linear Algebra I
 
 - [*Mathematics for Machine Learning*](https://mml-book.github.io/), Deisenroth, Faisal & Ong. Chapters 2–3, "Linear Algebra" and "Principal Component Analysis".
 - [*Essence of Linear Algebra* (3Blue1Brown)](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab).
@@ -59,7 +59,7 @@ By the milestone lesson you can say:
 | 5–8 | 3Blue1Brown chapters 5–9; Mathematics for Machine Learning, sections 2.4–2.6 (vector spaces, linear independence, basis and rank) | 2–3 per week from the end of Mathematics for Machine Learning chapter 2 |
 | 9–12 | Mathematics for Machine Learning, sections 2.7 (linear mappings) and 3.1–3.4 (norms, inner products, lengths, angles) | 2–3 per week from the end of Mathematics for Machine Learning chapters 2–3 |
 
-## Lessons Outline
+## Lessons outline
 
 | Lesson | Mini-project | Type |
 |---|---|---|

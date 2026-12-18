@@ -46,7 +46,7 @@ By the milestone lesson you can say:
 - I can explain the context window, the KV cache and how to compute its memory cost.
 - I can design a paired experiment, write the analysis plan before running it, and report what it could and could not detect.
 
-## Math Track - Probability
+## Math track - Probability
 
 - [*Introduction to Probability*](https://stat110.hsites.harvard.edu/?googsrc=ai-uk), Blitzstein & Hwang.
 - [*Mathematics for Machine Learning*](https://mml-book.github.io/), Deisenroth, Faisal & Ong. Chapter 6, "Probability and Distribution".
@@ -57,7 +57,7 @@ By the milestone lesson you can say:
 | 17–20 | Blitzstein & Hwang chapters 3–4 (random variables and their distributions; expectation) | 2–3 per week from the end of chapters 3–4 |
 | 21–24 | Blitzstein & Hwang chapters 5 (continuous random variables, the Normal) and the law of large numbers and central limit theorem sections of chapter 10; Mathematics for Machine Learning section 6.5 (the Gaussian) | 2–3 per week from the end of chapter 5 |
 
-## Lessons Outline
+## Lessons outline
 
 | Lesson | Mini-project | Type |
 |---|---|---|
