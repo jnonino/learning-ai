@@ -19,7 +19,7 @@ Close what slipped before the milestone, and give any skill marked *"shaky"* in 
 - S2–S4: Close the most important items, or take a side quest.
 - S5: Outline of the module's post from your S5 paragraphs.
 
-**Side quests**
+## Side quests
 
 - **A- Agent context management**: implement truncation, compaction (summarizing) and retrieval from history, and compare them on 10 long tasks (read Packer et al. 2023, ["MemGPT"](https://arxiv.org/abs/2310.08560), section 1–3).
 - **B- A tokenizer visualizer** for your blog.
