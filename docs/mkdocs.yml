@@ -147,8 +147,8 @@ nav:
               - Lesson 32: learning-path/course-1/module-3/lesson-32.md
               - Lesson 33: learning-path/course-1/module-3/lesson-33.md
               - Lesson 34: learning-path/course-1/module-3/lesson-34.md
-              # - Lesson 35: learning-path/course-1/module-3/lesson-35.md
-              # - Lesson 36: learning-path/course-1/module-3/lesson-36.md
+              - Lesson 35: learning-path/course-1/module-3/lesson-35.md
+              - Lesson 36: learning-path/course-1/module-3/lesson-36.md
           - Your own Transformer, inside your agent:
               - learning-path/course-1/module-4/index.md
               # - Lesson 37: learning-path/course-1/module-4/lesson-37.md
