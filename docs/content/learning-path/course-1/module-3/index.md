@@ -42,7 +42,7 @@ By the milestone lesson you can say:
 - I can implement backpropagation, from a scalar engine to tensors with broadcasting.
 - I can explain initialization, normalization and optimizers (`SGD`, momentum, `Adam`) and diagnose a network that doesn't train.
 
-## Math Track - Vector Calculus and Eigenvalues
+## Math track - Vector Calculus and Eigenvalues
 
 - [*Mathematics for Machine Learning*](https://mml-book.github.io/), Deisenroth, Faisal & Ong. Chapters 3, 4 and 5.
 
@@ -52,7 +52,7 @@ By the milestone lesson you can say:
 | 29–32 | [*Mathematics for Machine Learning*](https://mml-book.github.io/) sections 5.4–5.6 (gradients of matrices, useful identities, backpropagation and automatic differentiation) | 2–3 per week from the end of [*Mathematics for Machine Learning*](https://mml-book.github.io/) chapter 5 |
 | 33–36 | [*Mathematics for Machine Learning*](https://mml-book.github.io/) sections 3.5–3.8 (orthonormal bases, orthogonal projections) and sections 4.2, 4.4 (eigenvalues, eigendecomposition) | 2–3 per week from the end of [*Mathematics for Machine Learning*](https://mml-book.github.io/) chapters 3–4 |
 
-## Lessons Outline
+## Lessons outline
 
 | Lesson | Mini-project | Type |
 |---|---|---|
