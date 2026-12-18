@@ -59,8 +59,8 @@ By the milestone lesson you can say:
 | 37 | PyTorch, proven equal, and what seeds tell you | Mission |
 | 38 | Attention, memory you can look up | Mission |
 | 39 | The Transformer block | Mission |
-| 40 | GPT I: the model | Mission |
-| 41 | GPT II: training and generation | Mission |
+| 40 | GPT I, the model | Mission |
+| 41 | GPT II, training and generation | Mission |
 | 42 | Compute accounting and the storyteller run | Mission |
 | 43 | A KV cache in your GPT | Mission |
 | 44 | Real weights in your code: GPT-2 small | Mission |
