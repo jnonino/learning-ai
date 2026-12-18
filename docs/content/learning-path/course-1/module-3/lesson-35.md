@@ -16,7 +16,7 @@ This module is math-heavy, it is normal to need this lesson.
 
 ## Checkpoints
 
-- S1 — List open items; redo, without notes, the derivation you trust least.
+- S1: List open items; redo, without notes, the derivation you trust least.
 - S2–S4: Close the most important items, or take a side quest.
 - S5: Outline of the module's post from your S5 paragraphs.
 

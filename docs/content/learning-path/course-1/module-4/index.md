@@ -57,7 +57,7 @@ By the milestone lesson you can say:
 | Lesson | Mini-project | Type |
 |---|---|---|
 | 37 | PyTorch, proven equal, and what seeds tell you | Mission |
-| 38 | Attention: memory you can look up | Mission |
+| 38 | Attention, memory you can look up | Mission |
 | 39 | The Transformer block | Mission |
 | 40 | GPT I: the model | Mission |
 | 41 | GPT II: training and generation | Mission |
