@@ -63,7 +63,7 @@ By the milestone lesson you can say:
 | 41 | GPT II, training and generation | Mission |
 | 42 | Compute accounting and the storyteller run | Mission |
 | 43 | A KV cache in your GPT | Mission |
-| 44 | Real weights in your code: GPT-2 small | Mission |
+| 44 | Real weights in your code, GPT-2 small | Mission |
 | 45 | One harness, many brains, and a public demo | Mission |
 | 46 | Mini research project: one lesson, one question | Mission |
 | 47 | Buffer: catch up or a side quest | Buffer |
