@@ -1,5 +1,5 @@
 ---
-title: Multi-step tasks - Planning, budgets and traces
+title: "Multi-step tasks: planning, budgets and traces"
 tags:
   - Mission Lesson
 ---

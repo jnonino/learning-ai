@@ -1,5 +1,5 @@
 ---
-title: Tokens I, what the model actually reads
+title: "Tokens I: what the model actually reads"
 tags:
   - Mission Lesson
 ---

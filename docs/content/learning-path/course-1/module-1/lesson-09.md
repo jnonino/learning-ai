@@ -1,5 +1,5 @@
 ---
-title: Statistics by simulation - Error bars, the bootstrap and power
+title: "Statistics by simulation: error bars, the bootstrap and power"
 tags:
   - Mission Lesson
 ---

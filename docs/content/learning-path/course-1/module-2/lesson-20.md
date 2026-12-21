@@ -1,5 +1,5 @@
 ---
-title: Linear algebra pit stop, embeddings and their geometry
+title: "Linear algebra pit stop: embeddings and their geometry"
 tags:
   - Mission Lesson
 ---

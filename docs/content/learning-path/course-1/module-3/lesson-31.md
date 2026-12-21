@@ -1,5 +1,5 @@
 ---
-title: Tensor autograd II - matmul, reductions and property tests
+title: "Tensor autograd II: matmul, reductions and property tests"
 tags:
   - Mission Lesson
 ---

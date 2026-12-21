@@ -1,5 +1,5 @@
 ---
-title: Attention, memory you can look up
+title: "Attention: memory you can look up"
 tags:
   - Mission Lesson
 ---

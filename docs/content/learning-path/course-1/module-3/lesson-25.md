@@ -1,5 +1,5 @@
 ---
-title: Calculus pit stop, derivatives, gradients and the chain rule
+title: "Calculus pit stop: derivatives, gradients and the chain rule"
 tags:
   - Mission Lesson
 ---

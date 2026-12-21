@@ -57,14 +57,14 @@ By the milestone lesson you can say:
 | Lesson | Mini-project | Type |
 |---|---|---|
 | 37 | PyTorch, proven equal, and what seeds tell you | Mission |
-| 38 | Attention, memory you can look up | Mission |
+| 38 | Attention: memory you can look up | Mission |
 | 39 | The Transformer block | Mission |
-| 40 | GPT I, the model | Mission |
-| 41 | GPT II, training and generation | Mission |
+| 40 | GPT I: the model | Mission |
+| 41 | GPT II: training and generation | Mission |
 | 42 | Compute accounting and the storyteller run | Mission |
 | 43 | A KV cache in your GPT | Mission |
-| 44 | Real weights in your code, GPT-2 small | Mission |
+| 44 | Real weights in your code: GPT-2 small | Mission |
 | 45 | One harness, many brains... and a public demo | Mission |
-| 46 | Mini research project, one lesson, one question | Mission |
+| 46 | Mini research project: one lesson, one question | Mission |
 | 47 | Buffer - Catch up or a side quest | Buffer |
 | 48 | Milestone! The full stack | Milestone |

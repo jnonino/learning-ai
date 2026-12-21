@@ -1,5 +1,5 @@
 ---
-title: Structured output - Making the model answer in JSON
+title: "Structured output: making the model answer in JSON"
 tags:
   - Mission Lesson
 ---

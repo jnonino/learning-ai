@@ -1,5 +1,5 @@
 ---
-title: Probability pit stop, random variables, expectation and Bayes
+title: "Probability pit stop: random variables, expectation and Bayes"
 tags:
   - Mission Lesson
 ---

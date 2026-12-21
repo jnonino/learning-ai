@@ -1,5 +1,5 @@
 ---
-title: GPT I, the model
+title: "GPT I: the model"
 tags:
   - Mission Lesson
 ---
