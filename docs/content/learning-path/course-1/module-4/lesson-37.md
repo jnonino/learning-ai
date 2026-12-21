@@ -1,5 +1,5 @@
 ---
-title: PyTorch, proven equal, and what seeds tell you
+title: 37- PyTorch, proven equal, and what seeds tell you
 tags:
   - Mission Lesson
 ---

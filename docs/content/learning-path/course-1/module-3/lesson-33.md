@@ -1,5 +1,5 @@
 ---
-title: "Training well: initialization, normalization, regularization"
+title: "33- Training well: initialization, normalization, regularization"
 tags:
   - Mission Lesson
 ---

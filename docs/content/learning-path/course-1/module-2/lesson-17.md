@@ -1,5 +1,5 @@
 ---
-title: Sampling by hand
+title: 17- Sampling by hand
 tags:
   - Mission Lesson
 ---

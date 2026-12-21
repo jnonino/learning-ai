@@ -1,5 +1,5 @@
 ---
-title: Set up your lab and meet your local model
+title: 01- Set up your lab and meet your local model
 tags:
   - Mission Lesson
 ---

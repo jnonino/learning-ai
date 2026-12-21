@@ -1,5 +1,5 @@
 ---
-title: "Tensor autograd I: Broadcasting and elementwise operations"
+title: "30- Tensor autograd I: Broadcasting and elementwise operations"
 tags:
   - Mission Lesson
 ---
