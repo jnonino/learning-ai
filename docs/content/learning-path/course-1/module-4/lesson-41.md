@@ -1,5 +1,5 @@
 ---
-title: "GPT II: training and generation"
+title: "41- GPT II: training and generation"
 tags:
   - Mission Lesson
 ---

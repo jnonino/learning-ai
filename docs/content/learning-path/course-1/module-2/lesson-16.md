@@ -1,5 +1,5 @@
 ---
-title: Logits, `Softmax` and log-probabilities
+title: 16- Logits, `Softmax` and log-probabilities
 tags:
   - Mission Lesson
 ---

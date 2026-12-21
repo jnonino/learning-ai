@@ -1,5 +1,5 @@
 ---
-title: Milestone! The agent inspector
+title: 24- Milestone! The agent inspector
 tags:
   - Blog Post
   - Demo

@@ -1,5 +1,5 @@
 ---
-title: Likelihood, perplexity and information
+title: 18- Likelihood, perplexity and information
 tags:
   - Mission Lesson
 ---

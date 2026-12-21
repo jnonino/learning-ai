@@ -1,5 +1,5 @@
 ---
-title: Linear regression two ways, least squares and gradient descent
+title: 26- Linear regression two ways, least squares and gradient descent
 tags:
   - Mission Lesson
 ---

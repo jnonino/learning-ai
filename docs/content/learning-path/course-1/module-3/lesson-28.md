@@ -1,5 +1,5 @@
 ---
-title: Backpropagation by hand, computational graphs
+title: 28- Backpropagation by hand, computational graphs
 tags:
   - Mission Lesson
 ---

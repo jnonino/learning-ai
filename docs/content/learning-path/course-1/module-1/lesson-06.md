@@ -1,5 +1,5 @@
 ---
-title: A paper library and a vector index from scratch
+title: 06- A paper library and a vector index from scratch
 tags:
   - Mission Lesson
 ---
