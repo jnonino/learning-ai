@@ -1,5 +1,5 @@
 ---
-title: Tokens II, your own BPE and chat templates
+title: "Tokens II: your own BPE and chat templates"
 tags:
   - Mission Lesson
 ---

@@ -1,5 +1,5 @@
 ---
-title: Paper Reproduction, "Lost in the Middle" at small scale
+title: "Paper Reproduction: "Lost in the Middle" at small scale"
 tags:
   - Mission Lesson
 ---

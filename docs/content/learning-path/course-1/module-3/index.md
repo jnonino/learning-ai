@@ -56,15 +56,15 @@ By the milestone lesson you can say:
 
 | Lesson | Mini-project | Type |
 |---|---|---|
-| 25 | Calculus pit stop, derivatives, gradients and the chain rule | Mission |
+| 25 | Calculus pit stop: derivatives, gradients and the chain rule | Mission |
 | 26 | Linear regression two ways, least squares and gradient descent | Mission |
 | 27 | Classification, a tool router for your agent | Mission |
 | 28 | Backpropagation by hand: computational graphs | Mission |
 | 29 | A tiny autograd engine that trains a network | Mission |
-| 30 | Tensor autograd I - Broadcasting and elementwise operations | Mission |
-| 31 | Tensor autograd II - matmul, reductions and property tests | Mission |
+| 30 | Tensor autograd I: Broadcasting and elementwise operations | Mission |
+| 31 | Tensor autograd II: matmul, reductions and property tests | Mission |
 | 32 | Modules, optimizers and a real dataset | Mission |
-| 33 | Training well - Initialization, normalization, regularization | Mission |
+| 33 | Training well: initialization, normalization, regularization | Mission |
 | 34 | Your first neural language models | Mission |
 | 35 | Buffer - Catch up or a side quest | Buffer |
 | 36 | Milestone! Your framework trains real models | Milestone |
