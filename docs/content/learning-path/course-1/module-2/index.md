@@ -61,15 +61,15 @@ By the milestone lesson you can say:
 
 | Lesson | Mini-project | Type |
 |---|---|---|
-| 13 | Tokens I: what the model actually reads | Mission |
-| 14 | Tokens II: your own BPE and chat templates | Mission |
-| 15 | Probability pit stop: random variables, expectation and Bayes | Mission |
+| 13 | Tokens I, what the model actually reads | Mission |
+| 14 | Tokens II, your own BPE and chat templates | Mission |
+| 15 | Probability pit stop, random variables, expectation and Bayes | Mission |
 | 16 | Logits, `Softmax` and log-probabilities | Mission |
 | 17 | Sampling by hand | Mission |
 | 18 | Likelihood, perplexity and information | Mission |
-| 19 | Experiment: does decoding change your agent's success? | Mission |
-| 20 | Linear algebra pit stop: embeddings and their geometry | Mission |
+| 19 | Experiment, does decoding change your agent's success? | Mission |
+| 20 | Linear algebra pit stop, embeddings and their geometry | Mission |
 | 21 | The context window and the KV cache | Mission |
-| 22 | Reproduction: "Lost in the Middle" at small scale | Mission |
-| 23 | Buffer: catch up or a side quest | Buffer |
-| 24 | Milestone: the agent inspector | Milestone |
+| 22 | Paper Reproduction, "Lost in the Middle" at small scale | Mission |
+| 23 | Buffer - Catch up or a side quest | Buffer |
+| 24 | Milestone! The agent inspector | Milestone |

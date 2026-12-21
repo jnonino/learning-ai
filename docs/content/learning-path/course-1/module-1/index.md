@@ -65,13 +65,13 @@ By the milestone lesson you can say:
 |---|---|---|
 | 1 | Set up your lab and meet your local model | Mission |
 | 2 | A chat loop from scratch | Mission |
-| 3 | Structured output: making the model answer in JSON | Mission |
+| 3 | Structured output - Making the model answer in JSON | Mission |
 | 4 | Tool calling from scratch | Mission |
 | 5 | A safe code-execution tool | Mission |
 | 6 | A paper library and a vector index from scratch | Mission |
 | 7 | Grounded answers with citations | Mission |
-| 8 | Multi-step tasks: planning, budgets and traces | Mission |
-| 9 | Statistics by simulation: error bars, the bootstrap and power | Mission |
+| 8 | Multi-step tasks - Planning, budgets and traces | Mission |
+| 9 | Statistics by simulation - Error bars, the bootstrap and power | Mission |
 | 10 | Evaluating your agent — with error bars | Mission |
-| 11 | Buffer: catch up or a side quest | Buffer |
-| 12 | Milestone: research assistant v1 | Milestone |
+| 11 | Buffer - Catch up or a side quest | Buffer |
+| 12 | Milestone! Research Assistant v1 | Milestone |
