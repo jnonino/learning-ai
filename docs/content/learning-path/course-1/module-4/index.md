@@ -42,7 +42,7 @@ By the milestone lesson you can say:
 - I can load real pre-trained weights into my own implementation and prove it is correct.
 - I can say whether a difference between two training runs is real.
 
-## Math track - Singular Value Decomposition (SVD), optimization and review
+## Math track: Singular Value Decomposition (SVD), optimization and review
 
 - [*Mathematics for Machine Learning*](https://mml-book.github.io/), Deisenroth, Faisal & Ong. Chapters 4 and 7.
 
